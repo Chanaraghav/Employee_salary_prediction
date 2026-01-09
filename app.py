@@ -4,7 +4,7 @@ import joblib
 
 model = joblib.load("salary_model.pkl")
 
-st.title("Employee Income Prediction App")
+st.title("Employee Salary Prediction App")
 
 with st.form("income_form"):
     age = st.number_input("Age", min_value=18, max_value=100)
